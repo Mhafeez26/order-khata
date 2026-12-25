@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ur-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order Khata</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Order Khata</h1>
+    <p>Baqaya raqam: <strong id="due-total">Rs 0</strong></p>
+  </header>
+  <main>
+    <form id="form">
+      <h2>Naya order</h2>
+      <label>Gahak ka naam <input name="name" required></label>
+      <label>WhatsApp number <input name="phone" type="tel" placeholder="03001234567"></label>
+      <label>Item <input name="item" required></label>
+      <label>Delivery tareekh <input name="due" type="date" required></label>
+      <label>Qeemat (Rs) <input name="price" type="number" min="0" required></label>
+      <label>Advance (Rs) <input name="paid" type="number" min="0" value="0"></label>
+      <button>Order save karein</button>
+      <p id="error" role="alert"></p>
+    </form>
+    <section>
+      <nav>
+        <button data-filter="open" class="active">Baaki orders</button>
+        <button data-filter="today">Aaj aur kal</button>
+        <button data-filter="done">Mukammal</button>
+      </nav>
+      <ul id="list"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
